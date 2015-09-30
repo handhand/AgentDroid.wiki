@@ -1,0 +1,1 @@
+AgentDroid is actually doing a typical man in the middle attack. This shows just how unsecure a rooted device can be.
